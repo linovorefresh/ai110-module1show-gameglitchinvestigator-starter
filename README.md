@@ -33,11 +33,12 @@ It wrote the code, ran away, and now the game is unplayable.
 
 Describe your fixed game in numbered steps so a reader can follow along without watching a video:
 
-1. <!-- Describe this step -->
-2. <!-- Describe this step -->
-3. <!-- Describe this step -->
-4. <!-- Describe this step -->
-5. <!-- Add more steps as needed -->
+1. User changes the sidebar Difficulty select.
+2. Observe that the "Guess a number between X and Y" message updates correctly.
+3. User enters a guess of `40`.
+4. Game returns `("Too High", "📉 Go LOWER!")`.
+5. User enters the secret number.
+6. Game returns `("Win", "🎉 Correct!")`.
 
 **Screenshot** *(optional)*: <!-- Insert a screenshot of your fixed, winning game here -->
 
